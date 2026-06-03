@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>R3ORDR PFP Generator 🔁 | Premium Web3 Identity Kit</title>
+  <meta name="description"
+    content="Upload any NFT and instantly transform it into a complete premium R3ORDR X profile picture, Cover Banner, and Mockup Kit.">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/color-thief/2.6.0/color-thief.umd.js"></script>
+</head>
+
+
+<div class="app-container">
+
+  <!-- Hero / Title Header -->
+  <header class="reveal-anim" style="animation-delay: 0.1s;">
+    <div class="system-pill" id="system-status">System Calibrated</div>
+    <h1 class="hero-title"><span class="text-gradient">GENERATE YOUR PFP R3ORDR</span></h1>
+    <p class="hero-subtitle">Upload any NFT and instantly transform it into a complete R3ORDR identity kit.</p>
+  </header>
+
+  <!-- Main Workspace Dashboard Grid -->
+  <main class="dashboard-grid">
+
+    <!-- Left Column: Input, Trigger and Diagnostics -->
+    <section class="glass-card scifi-corners reveal-anim" style="animation-delay: 0.2s;">
+      <h2 class="card-title">
+        <i data-lucide="radio"></i> Signal Intake Port
+      </h2>
+
+      <!-- Drag & Drop Zone -->
+      <div class="upload-zone" id="drop-zone">
+        <div class="scanner-bar" id="scanner-bar"></div>
+
+        <div class="upload-icon-container" id="upload-icon">
+          <i data-lucide="upload-cloud"></i>
+        </div>
+
+        <div class="upload-text-block">
+          <p class="upload-label" id="upload-main-text">Drag NFT image here or click to browse</p>
+          <p class="upload-sublabel" id="upload-sub-text">Supports JPEG, PNG, WEBP up to 10MB</p>
+        </div>
+
+        <!-- Selected Image Preview -->
+        <div class="upload-preview-container" id="preview-box">
+          <img id="preview-img-src" src="" alt="Uploaded NFT Source">
+        </div>
+      </div>
+
+      <!-- Native Hidden File Input -->
+      <input type="file" id="nft-file-input" accept="image/*" style="display: none;">
+
+      <!-- CTA Trigger Button -->
+      <button class="btn-primary" id="btn-generate" disabled>
+        <span>Generate My Signal</span> <i data-lucide="refresh-cw"></i>
+      </button>
+
+      <!-- Simulated AI Diagnostics Console -->
+      <div class="terminal-card">
+        <div class="terminal-header">
+          <div class="terminal-title">
+            <div class="terminal-status-dot"></div>
+            <span>R3ORDR Core Terminal v2.79</span>
+          </div>
+          <span style="font-family: var(--font-mono); font-size: 0.65rem; color: #555;">PORT // 8080</span>
+        </div>
+        <div class="terminal-window" id="terminal-log">
+          <div class="terminal-line sys">[SYSTEM] Awaiting NFT upload payload...</div>
+          <div class="terminal-line sys">[SYSTEM] All systems nominal. ready.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right Column: Visual Showcase & X Mockup (Revealed upon generation) -->
+    <section class="glass-card scifi-corners reveal-anim" id="kit-output-card"
+      style="animation-delay: 0.3s; display: none;">
+
+      <h2 class="card-title">
+        <i data-lucide="shield-check"></i> Generated R3ORDR Kit
+      </h2>
+
+      <!-- Extracted Dynamic Swatches -->
+      <div>
+        <span class="asset-label" style="display: block; margin-bottom: 0.5rem;">Extracted NFT Chromatic Spectrum</span>
+        <div class="palette-container" id="swatches-row">
+          <!-- Dynamic swatch cards will generate here -->
+        </div>
+      </div>
+
+      <!-- Generated Assets Assets (PFP + Banner Side-by-Side Showcase) -->
+      <div class="preview-grid" style="margin-top: 1.5rem;">
+
+        <div class="asset-preview-card">
+          <div class="asset-preview-header">
+            <span class="asset-label">X Cover Banner</span>
+            <span class="asset-resolution">1500 × 500</span>
+          </div>
+          <div class="asset-body asset-body--banner">
+            <img id="banner-output-preview" class="preview-img" src="" alt="Generated X Cover Banner">
+          </div>
+        </div>
+
+        <div class="asset-preview-card">
+          <div class="asset-preview-header">
+            <span class="asset-label">X Avatar PFP</span>
+            <span class="asset-resolution">400 × 400</span>
+          </div>
+          <div class="asset-body">
+            <img id="pfp-output-preview" class="preview-img circle-crop" src="" alt="Generated X Profile PFP">
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Live Realistic Twitter/X Profile Mockup -->
+      <div style="margin-top: 1.5rem;">
+        <span class="asset-label" style="display: block; margin-bottom: 0.75rem;">Live X Profile Preview</span>
+
+        <div class="x-mockup-wrapper">
+
+          <div class="x-nav-bar">
+            <div class="x-back-icon">
+              <i data-lucide="arrow-left" style="width: 20px; height: 20px;"></i>
+            </div>
+            <div class="x-nav-text">
+              <span class="x-nav-name" id="mockup-nav-name">R3ORDR SIGNAL <svg class="x-badge-verified"
+                  viewBox="0 0 24 24">
+                  <path
+                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.944.09-1.37.26C14.75 2.513 13.483 1.5 12 1.5s-2.75 1.013-3.398 2.27c-.426-.17-.89-.26-1.37-.26-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .944-.09 1.37-.26.648 1.257 1.914 2.27 3.398 2.27s2.75-1.013 3.398-2.27c.426.17.89.26 1.37.26 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.5 4l-4-4 1.5-1.5 2.5 2.5 6-6 1.5 1.5-7.5 7.5z" />
+                </svg></span>
+              <span class="x-nav-tweets">1,337 Posts</span>
+            </div>
+          </div>
+
+          <!-- Profile Banner Banner -->
+          <div class="x-banner-area">
+            <img id="mockup-banner-img" class="x-banner-img" src="" alt="Mockup Banner Preview">
+          </div>
+
+          <!-- Overlapping Profile Avatar -->
+          <div class="x-avatar-area">
+            <div class="x-avatar-ring">
+              <img id="mockup-pfp-img" class="x-avatar-img" src="" alt="Mockup Avatar Preview">
+            </div>
+          </div>
+
+          <!-- Action buttons row -->
+          <div class="x-action-row">
+            <button class="x-btn-follow" disabled>Follow</button>
+          </div>
+
+          <!-- Profile Info and Bio details -->
+          <div class="x-profile-details">
+            <div class="x-user-name" id="mockup-profile-name">
+              R3ORDR SIGNAL
+              <svg class="x-badge-verified" viewBox="0 0 24 24">
+                <path
+                  d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.944.09-1.37.26C14.75 2.513 13.483 1.5 12 1.5s-2.75 1.013-3.398 2.27c-.426-.17-.89-.26-1.37-.26-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .944-.09 1.37-.26.648 1.257 1.914 2.27 3.398 2.27s2.75-1.013 3.398-2.27c.426.17.89.26 1.37.26 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.5 4l-4-4 1.5-1.5 2.5 2.5 6-6 1.5 1.5-7.5 7.5z" />
+              </svg>
+            </div>
+            <div class="x-user-handle" id="mockup-profile-handle">@R3ORDR_SIGNAL</div>
+            <div class="x-bio">
+              Exploring Web3 through words & ideas.
+            </div>
+
+            <div class="x-stats">
+              <div>
+                <span class="x-stat-val">12.5K</span> <span class="x-stat-label">Following</span>
+              </div>
+              <div>
+                <span class="x-stat-val">94.8K</span> <span class="x-stat-label">Followers</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Profile Nav Tabs -->
+          <div class="x-tabs">
+            <div class="x-tab active">Posts</div>
+            <div class="x-tab">Replies</div>
+            <div class="x-tab">Highlights</div>
+            <div class="x-tab">Media</div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Download Action Button -->
+      <div class="download-actions">
+
+
+        <button class="btn-primary" id="btn-download-pfp">
+          <span>Download PFP</span>
+        </button>
+
+        <button class="btn-primary" id="btn-download-banner">
+          <span>Download Banner</span>
+        </button>
+
+
+
+      </div>
+
+    </section>
+
+  </main>
+
+</div>
+
+<!-- Offscreen Processing Canvases -->
+<!-- Extract Canvas: 50x50 used to extract pixels efficiently -->
+<canvas id="canvas-extract" width="50" height="50" style="display: none;"></canvas>
+<!-- PFP Canvas: 400x400 output -->
+<canvas id="canvas-pfp" width="400" height="400" style="display: none;"></canvas>
+<!-- Banner Canvas: 1500x500 output -->
+<canvas id="canvas-banner" width="1500" height="500" style="display: none;"></canvas>
+<!-- Mockup Assembly Canvas: 1200x800 for the final preview package -->
+<canvas id="canvas-mockup" width="1200" height="800" style="display: none;"></canvas>
+
+<!-- CDNs for JS Libraries -->
+<!-- Confetti library -->
+<script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+<!-- JSZip library -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<!-- Lucide Icons -->
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<!-- Main Application Logic Script -->
+<script src="app.js" defer></script>
+
+</body>
+
+</html>
